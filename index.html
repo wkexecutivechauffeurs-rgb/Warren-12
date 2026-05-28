@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WK Executive Chauffeurs | Luxury Transport Cape Town</title>
+<meta name="description" content="WK Executive Chauffeurs offers luxury chauffeur services, VIP protection, and exclusive Cape Town tours. Professional, discreet, world-class.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#D4AF37;--black:#0a0a0a;--black-soft:#111;--black-lighter:#1a1a1a;--white:#fff;--gray:#888}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:var(--black);color:var(--white);line-height:1.6}
+h1,h2,h3{font-family:'Cinzel',serif;letter-spacing:.15em;font-weight:400}
+a{text-decoration:none;color:var(--gold)}
+
+/* Nav */
+nav{position:fixed;top:0;width:100%;z-index:1000;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,.95);border-bottom:1px solid rgba(212,175,55,.1)}
+.logo{font-family:'Cinzel',serif;color:var(--gold);font-size:1.1rem;letter-spacing:.2em;font-weight:600}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--white);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;transition:color .3s}
+.nav-links a:hover{color:var(--gold)}
+
+/* Hero */
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2rem;background:linear-gradient(135deg,#1a1a1a 0%,#0a0a0a 50%,#1a1a1a 100%);position:relative}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(to bottom,rgba(10,10,10,.3),rgba(10,10,10,.6),rgba(10,10,10,1))}
+.hero-content{position:relative;z-index:2;max-width:800px}
+.hero-subtitle{color:var(--gold);font-size:.8rem;letter-spacing:.4em;text-transform:uppercase;margin-bottom:1.5rem}
+.hero-title{font-size:clamp(1.8rem,4vw,3.5rem);margin-bottom:1.5rem;line-height:1.2;text-transform:uppercase}
+.hero-title span{color:var(--gold);display:block}
+.hero-text{color:var(--gray);max-width:600px;margin:0 auto 2rem;font-weight:300}
+.btn{display:inline-block;padding:1rem 2.5rem;border:1px solid var(--gold);color:var(--gold);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;transition:all .3s;margin:.5rem}
+.btn:hover{background:var(--gold);color:var(--black)}
+.btn-wa{background:#25D366;color:var(--white);border-color:#25D366}
+.btn-wa:hover{background:#128C7E}
+
+/* Sections */
+section{padding:5rem 2rem}
+.section-header{text-align:center;margin-bottom:3rem}
+.section-label{color:var(--gold);font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;margin-bottom:1rem}
+.section-title{font-size:clamp(1.5rem,3vw,2.5rem);margin-bottom:1rem}
+
+/* About */
+.about{background:var(--black-soft)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;max-width:1000px;margin:0 auto}
+.about-img{background:var(--black-lighter);min-height:350px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Cinzel',serif}
+.about-text{color:var(--gray);margin-bottom:1rem}
+.stats{display:flex;gap:2rem;margin-top:2rem;padding-top:2rem;border-top:1px solid rgba(212,175,55,.2)}
+.stat h3{color:var(--gold);font-size:1.8rem}
+.stat p{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gray)}
+
+/* Fleet */
+.fleet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;max-width:1000px;margin:0 auto}
+.fleet-card{background:var(--black-lighter);border:1px solid rgba(212,175,55,.1);padding:2rem;text-align:center;transition:all .3s}
+.fleet-card:hover{border-color:rgba(212,175,55,.4);transform:translateY(-5px)}
+.fleet-img{height:200px;background:linear-gradient(135deg,var(--black-lighter),var(--black-soft));display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Cinzel',serif;margin-bottom:1.5rem}
+.fleet-card h3{color:var(--gold);font-size:1.1rem;margin-bottom:.5rem}
+.fleet-card p{color:var(--gray);font-size:.85rem}
+
+/* Services */
+.services{background:linear-gradient(to bottom,var(--black),var(--black-soft))}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;max-width:1000px;margin:0 auto}
+.service-card{background:var(--black-lighter);border:1px solid rgba(212,175,55,.1);overflow:hidden;transition:all .3s}
+.service-card:hover{border-color:rgba(212,175,55,.4)}
+.service-img{height:200px;background:linear-gradient(135deg,var(--black-lighter),var(--black-soft));display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Cinzel',serif}
+.service-info{padding:1.5rem}
+.service-info h3{color:var(--gold);margin-bottom:.5rem}
+.service-info p{color:var(--gray);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tags span{font-size:.65rem;color:var(--gold);border:1px solid rgba(212,175,55,.3);padding:.2rem .6rem;text-transform:uppercase}
+
+/* VIP */
+.vip{background:var(--black-soft)}
+.vip-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;max-width:1000px;margin:0 auto}
+.vip-img{background:var(--black-lighter);min-height:400px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Cinzel',serif}
+.vip-text{color:var(--gray);margin-bottom:1rem}
+.vip-list{list-style:none;margin-top:1.5rem}
+.vip-list li{color:var(--gray);padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.05);display:flex;align-items:center;gap:.8rem}
+.vip-list li::before{content:'◆';color:var(--gold);font-size:.6rem}
+
+/* Booking */
+.booking{background:var(--black-soft);text-align:center}
+.booking-form{max-width:700px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem;text-align:left}
+.form-group{position:relative}
+.form-group.full{grid-column:1/-1}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:1rem;background:var(--black-lighter);border:1px solid rgba(212,175,55,.2);color:var(--white);font-family:'Montserrat',sans-serif;outline:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold)}
+.form-group label{position:absolute;top:.8rem;left:1rem;color:var(--gray);font-size:.8rem;pointer-events:none;transition:all .3s}
+.form-group input:focus+label,.form-group input:not(:placeholder-shown)+label,.form-group select:valid+label,.form-group textarea:focus+label{top:.2rem;font-size:.6rem;color:var(--gold);text-transform:uppercase}
+.form-group textarea{min-height:100px;resize:vertical}
+.quick-contact{background:rgba(212,175,55,.03);border:1px solid rgba(212,175,55,.15);padding:2rem;margin-bottom:2rem}
+.quick-contact h4{color:var(--gold);margin-bottom:1rem;letter-spacing:.2em;text-transform:uppercase}
+.quick-contact p{color:var(--gray);margin-bottom:1.5rem}
+
+/* Footer */
+footer{background:var(--black);border-top:1px solid rgba(212,175,55,.1);padding:3rem 2rem;text-align:center}
+footer .logo{font-size:1.3rem;margin-bottom:1rem}
+footer p{color:var(--gray);font-size:.85rem;margin-bottom:.5rem}
+footer a{color:var(--gold)}
+
+/* Mobile */
+@media(max-width:768px){
+.nav-links{display:none}
+.about-grid,.vip-grid{grid-template-columns:1fr}
+.booking-form{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#" class="logo">WK Executive</a>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#fleet">Fleet</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#vip">VIP</a></li>
+<li><a href="#booking">Book</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<p class="hero-subtitle">Luxury Transport & VIP Protection</p>
+<h1 class="hero-title">Experience Cape Town <span>In Unparalleled Style</span></h1>
+<p class="hero-text">Premium chauffeur services, exclusive tours, and professional security for discerning clients who demand excellence.</p>
+<a href="#booking" class="btn">Book Your Journey</a>
+<a href="https://wa.me/27729094221" class="btn btn-wa" target="_blank">WhatsApp Us</a>
+</div>
+</section>
+
+<section id="about" class="about">
+<div class="section-header">
+<span class="section-label">About Us</span>
+<h2 class="section-title">Defining Luxury Transport</h2>
+</div>
+<div class="about-grid">
+<div class="about-img">WK Executive<br><small>Image Coming Soon</small></div>
+<div>
+<p class="about-text">WK Executive Chauffeurs sets the standard for premium transportation in Cape Town. With a fleet of meticulously maintained luxury vehicles and a team of highly trained professionals, we deliver an experience that transcends ordinary travel.</p>
+<p class="about-text">From airport transfers to full-day tours, corporate events to VIP protection, every journey is crafted with precision, discretion, and uncompromising attention to detail.</p>
+<div class="stats">
+<div class="stat"><h3>10+</h3><p>Years Experience</p></div>
+<div class="stat"><h3>5000+</h3><p>Happy Clients</p></div>
+<div class="stat"><h3>24/7</h3><p>Availability</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="fleet">
+<div class="section-header">
+<span class="section-label">Our Fleet</span>
+<h2 class="section-title">Vehicles of Distinction</h2>
+</div>
+<div class="fleet-grid">
+<div class="fleet-card">
+<div class="fleet-img">Mercedes S-Class</div>
+<h3>Mercedes S-Class</h3>
+<p>The pinnacle of luxury sedans</p>
+</div>
+<div class="fleet-card">
+<div class="fleet-img">BMW X5</div>
+<h3>BMW X5</h3>
+<p>Luxury SUV for any terrain</p>
+</div>
+<div class="fleet-card">
+<div class="fleet-img">Mercedes V-Class</div>
+<h3>Mercedes V-Class</h3>
+<p>Executive group transport</p>
+</div>
+</div>
+</section>
+
+<section id="services" class="services">
+<div class="section-header">
+<span class="section-label">Services</span>
+<h2 class="section-title">Exclusive Experiences</h2>
+</div>
+<div class="services-grid">
+<div class="service-card">
+<div class="service-img">Cape Winelands</div>
+<div class="service-info">
+<h3>Cape Winelands Tour</h3>
+<p>Explore Stellenbosch, Franschhoek, and Paarl in style. Private tastings at world-renowned estates.</p>
+<div class="tags"><span>Full Day</span><span>Private</span><span>Wine</span></div>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img">Cape Peninsula</div>
+<div class="service-info">
+<h3>Cape Peninsula Tour</h3>
+<p>Scenic coastal drive to Cape Point, Boulders Beach penguins, and Chapman's Peak Drive.</p>
+<div class="tags"><span>Scenic</span><span>Wildlife</span></div>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img">Garden Route</div>
+<div class="service-info">
+<h3>Garden Route Tour</h3>
+<p>Multi-day luxury journey along South Africa's most beautiful coastline.</p>
+<div class="tags"><span>Multi-Day</span><span>Adventure</span></div>
+</div>
+</div>
+<div class="service-card">
+<div class="service-img">Hermanus</div>
+<div class="service-info">
+<h3>Hermanus Whale Watching</h3>
+<p>Witness magnificent Southern Right whales from June to November.</p>
+<div class="tags"><span>Seasonal</span><span>Marine</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="vip" class="vip">
+<div class="section-header">
+<span class="section-label">Security</span>
+<h2 class="section-title">VIP Protection Services</h2>
+</div>
+<div class="vip-grid">
+<div class="vip-img">VIP Protection<br><small>Image Coming Soon</small></div>
+<div>
+<p class="vip-text">For high-profile individuals, executives, and dignitaries who require discreet, professional security. Our close protection officers are highly trained and experienced in risk assessment and secure transport.</p>
+<p class="vip-text">We provide comprehensive security solutions tailored to your specific needs, ensuring your safety without compromising your comfort or privacy.</p>
+<ul class="vip-list">
+<li>Close Protection Officers</li>
+<li>Secure Transport Solutions</li>
+<li>Risk Assessment & Planning</li>
+<li>Discreet & Professional Service</li>
+<li>24/7 Availability</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="booking" class="booking">
+<div class="section-header">
+<span class="section-label">Reservations</span>
+<h2 class="section-title">Book Your Experience</h2>
+</div>
+
+<div class="quick-contact">
+<h4>Quick Contact</h4>
+<p>Prefer to speak directly? Reach us instantly via WhatsApp or phone.</p>
+<a href="https://wa.me/27729094221" class="btn btn-wa" target="_blank">WhatsApp: +27 72 909 4221</a>
+<a href="tel:+27729094221" class="btn">Call Now</a>
+</div>
+
+<form class="booking-form" action="https://wa.me/27729094221" method="get" target="_blank">
+<div class="form-group">
+<input type="text" name="name" placeholder=" " required>
+<label>Full Name</label>
+</div>
+<div class="form-group">
+<input type="email" name="email" placeholder=" " required>
+<label>Email</label>
+</div>
+<div class="form-group">
+<input type="tel" name="phone" placeholder=" " required>
+<label>Phone</label>
+</div>
+<div class="form-group">
+<select name="service" required>
+<option value="" disabled selected></option>
+<option>Airport Transfer</option>
+<option>Cape Winelands Tour</option>
+<option>Cape Peninsula Tour</option>
+<option>Garden Route Tour</option>
+<option>Hermanus Whale Watching</option>
+<option>VIP Protection</option>
+<option>Corporate Transport</option>
+</select>
+<label>Service</label>
+</div>
+<div class="form-group">
+<input type="date" name="date" placeholder=" " required>
+<label>Date</label>
+</div>
+<div class="form-group">
+<input type="number" name="passengers" min="1" max="20" placeholder=" " required>
+<label>Passengers</label>
+</div>
+<div class="form-group full">
+<textarea name="message" placeholder=" "></textarea>
+<label>Special Requests</label>
+</div>
+<div class="form-group full" style="text-align:center">
+<button type="submit" class="btn">Submit via WhatsApp</button>
+</div>
+</form>
+</section>
+
+<footer>
+<div class="logo">WK Executive Chauffeurs</div>
+<p>Luxury Transport & VIP Protection Cape Town</p>
+<p>33 Middleton Rd, Claremont, Cape Town, 7708</p>
+<p><a href="tel:+27729094221">+27 72 909 4221</a> | <a href="mailto:wk.executivechauffeur@gmail.com">wk.executivechauffeur@gmail.com</a></p>
+<p style="margin-top:2rem;font-size:.75rem">&copy; 2026 WK Executive Chauffeurs. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
